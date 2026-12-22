@@ -1,0 +1,38 @@
+[project]
+name = "privacy-shield"
+version = "3.1.0"
+description = "Privacy-first batch masking for Excel and Word documents"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "PrivacyShield Team" }
+]
+dependencies = [
+    "flet[desktop]==1.1.4",
+    "openpyxl==3.1.5",
+    "python-docx==1.2.0",
+    "Faker==40.69.0",
+    "torch==2.5.1+cpu",
+    "transformers==4.46.3",
+    "safetensors==0.4.5",
+    "sentencepiece==0.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==8.4.2",
+    "flet-cli==1.1.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.flet]
+org = "sg.edu.ntu"
+product = "privacy-shield"
+company = "PrivacyShield Team"
+copyright = "Copyright (C) 2026 by PrivacyShield Team"
+
+[tool.flet.app]
+path = "src"

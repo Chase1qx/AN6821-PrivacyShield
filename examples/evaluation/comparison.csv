@@ -1,0 +1,12 @@
+﻿Evaluation Metric,Without NLP,With NLP
+Files processed,80,80
+Actual sensitive items,10849,10849
+Correctly identified,9800,10788
+Missed,1049,61
+False positives,0,213
+Recall,90.33%,99.44%
+Precision,100.00%,98.06%
+Approved items,9800,11001
+Successfully masked,9800,11001
+Masking Success Rate,100.00%,100.00%
+Processing Time (seconds),28.092,73.954
